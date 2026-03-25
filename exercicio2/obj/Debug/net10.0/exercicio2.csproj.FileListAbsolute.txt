@@ -1,0 +1,14 @@
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\obj\Debug\net10.0\exercicio2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\obj\Debug\net10.0\exercicio2.AssemblyInfoInputs.cache
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\obj\Debug\net10.0\exercicio2.AssemblyInfo.cs
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\obj\Debug\net10.0\exercicio2.csproj.CoreCompileInputs.cache
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\bin\Debug\net10.0\exercicio2.exe
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\bin\Debug\net10.0\exercicio2.deps.json
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\bin\Debug\net10.0\exercicio2.runtimeconfig.json
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\bin\Debug\net10.0\exercicio2.dll
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\bin\Debug\net10.0\exercicio2.pdb
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\obj\Debug\net10.0\exercicio2.dll
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\obj\Debug\net10.0\refint\exercicio2.dll
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\obj\Debug\net10.0\exercicio2.pdb
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\obj\Debug\net10.0\exercicio2.genruntimeconfig.cache
+C:\Users\umbom\OneDrive\Área de Trabalho\vetoresMatrizes\exercicio2\obj\Debug\net10.0\ref\exercicio2.dll
